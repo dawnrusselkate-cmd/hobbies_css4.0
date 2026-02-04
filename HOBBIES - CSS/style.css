@@ -1,0 +1,138 @@
+body {
+    font-family: Georgia;
+    margin: 0;
+	text-align: center;
+	background-image: url("https://i.pinimg.com/originals/b9/93/1e/b9931e819d3057919a43fdbe692bbcc1.gif");
+	background-repeat:no-repeat;
+}
+
+header {
+    background-color: #F8EDD6;
+	border: 2px solid #452216;
+	border-radius: 12px;
+    color: #783719;
+    padding: 20px;
+	margin: 20px auto;
+	width: 80%;
+    text-align: center;
+}
+
+.tagline {
+    font-style: italic;
+}
+
+nav {
+    background-color: #F8EDD6;
+    text-align: center;
+    padding: 20px;
+	border: 2px solid #452216;
+	border-radius: 12px;
+	width: 80%;
+	margin: 20px auto;
+}
+
+nav a:link {
+    color: #6D387C;
+    margin: 10px;
+    text-decoration: none;
+}
+
+nav a:visited {
+    color: #F6D73F;
+	margin: 10px;
+    text-decoration: none;
+}
+
+nav a:hover {
+    color: #E34C83;
+	margin: 10px;
+    text-decoration: none;
+}
+
+nav a:active {
+    color: #F26051;
+	margin: 10px;
+    text-decoration: none;
+}
+
+.content {
+	background-image: url("https://i.pinimg.com/originals/76/7d/68/767d687e4a8b796f54553c0b0fe641a3.gif");
+	background-repeat:no-repeat;
+	width: 80%;
+	margin: 20px auto;
+    padding: 20px;
+}
+
+.post {
+    background-image: url("https://i.pinimg.com/originals/89/7c/e1/897ce1cfc4752f0b4f317c3889d90047.gif");
+	background-repeat:no-repeat;
+    padding: 15px;
+    margin-bottom: 20px;
+	justify-content: center;
+}
+
+.post img {
+    width: 300px;
+	height: 200px;
+	object-fit: cover;
+	display: block;
+	margin-left: auto;
+	margin-right: auto;
+}
+
+.date {
+    color: #C97338;
+    font-weight: bold;
+}
+
+.gallery {
+	background-image: url("https://i.pinimg.com/originals/ae/92/03/ae9203c09e26d741228b0d1beedf2ce5.gif");
+	background-repeat:no-repeat;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    padding: 20px;
+}
+
+.gallery-item img {
+    width: 200px;
+	height: 200px;
+	object-fit: cover;
+	transition: transform 0.3s ease;
+
+}
+
+.gallery-item img:hover {
+    transform: scale(1.1);
+}
+
+.highlight {
+    color: #D39858;
+    font-weight: bold;
+}
+
+.profile {
+    width: 200px;
+	height: 200px;
+	object-fit:cover;
+	border-radius: 50%
+    display: block;
+    margin-bottom: 0 auto 15px;
+	border: 4px solid #452216;
+	box-shadow: 0 4px 10px #282119;
+	transition: transform 0.3s ease;
+	margin-left: auto;
+	margin-right: auto;
+}
+
+.profile:hover
+	transform: scale(1.05);
+	
+}
+
+footer {
+    background-color: #F8EDD6;
+    color: #783719;
+    text-align: center;
+    padding: 10px;
+}
